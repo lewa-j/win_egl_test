@@ -1,0 +1,9 @@
+.vs
+*.vcxproj.user
+packages
+build
+lib
+Win32_Debug
+Win32_Release
+x64_Debug
+x64_Release
